@@ -1,0 +1,138 @@
+{
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "headings": "600",
+      "body": "400",
+      "bold": "600"
+    },
+    "sizes": {
+      "h1": "text-3xl md:text-4xl tracking-tight",
+      "h2": "text-2xl tracking-tight",
+      "h3": "text-xl font-semibold",
+      "body": "text-sm leading-relaxed",
+      "small": "text-xs text-muted-foreground"
+    }
+  },
+  "colors": {
+    "theme": "light",
+    "palette": {
+      "background": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "primary": "#4F46E5",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F1F5F9",
+      "secondary_foreground": "#0F172A",
+      "muted": "#F1F5F9",
+      "muted_foreground": "#64748B",
+      "border": "#E2E8F0",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "danger": "#EF4444",
+      "info": "#3B82F6"
+    },
+    "status_colors": {
+      "paid": "bg-emerald-100 text-emerald-700 border-emerald-200",
+      "credit": "bg-amber-100 text-amber-700 border-amber-200",
+      "debt": "bg-red-100 text-red-700 border-red-200"
+    }
+  },
+  "layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section_gap": "gap-8",
+      "component_gap": "gap-4",
+      "internal_padding": "p-6"
+    },
+    "grid_system": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "cards": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm rounded-md px-4 py-2 transition-all",
+      "secondary": "bg-white border border-slate-200 hover:bg-slate-50 text-slate-900 shadow-sm rounded-md px-4 py-2 transition-all",
+      "ghost": "hover:bg-slate-100 text-slate-600 hover:text-slate-900"
+    },
+    "cards": {
+      "base": "bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-200",
+      "header": "p-6 border-b border-slate-100",
+      "content": "p-6"
+    },
+    "inputs": {
+      "base": "border-slate-200 focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 rounded-md"
+    },
+    "tables": {
+      "wrapper": "border border-slate-200 rounded-lg overflow-hidden",
+      "header": "bg-slate-50 text-slate-500 font-medium text-xs uppercase tracking-wider",
+      "row": "hover:bg-slate-50/50 transition-colors border-b border-slate-100 last:border-0"
+    }
+  },
+  "pages": {
+    "dashboard": {
+      "layout": "bento",
+      "sections": [
+        {
+          "name": "Stats Overview",
+          "type": "kpi_grid",
+          "grid_span": "col-span-12",
+          "items": ["Total Sales (Today)", "Total Debt (Unpaid)", "Active Orders"]
+        },
+        {
+          "name": "Recent Activity",
+          "type": "list",
+          "grid_span": "col-span-12 lg:col-span-8",
+          "description": "List of recent orders with status badges"
+        },
+        {
+          "name": "Quick Actions",
+          "type": "actions",
+          "grid_span": "col-span-12 lg:col-span-4",
+          "items": ["New Order", "Add Product", "View Debts"]
+        }
+      ]
+    },
+    "products": {
+      "layout": "list_view",
+      "features": ["Search bar", "Filter by category", "Add Product Modal", "Edit/Delete Actions"]
+    },
+    "orders": {
+      "layout": "split_view",
+      "features": ["Order Creation Wizard (Step 1: Client, Step 2: Products, Step 3: Payment)", "Order History Table"]
+    }
+  },
+  "visual_enhancers": {
+    "shadows": "shadow-[0_2px_8px_rgba(0,0,0,0.04)]",
+    "borders": "border border-slate-200",
+    "radius": "rounded-xl",
+    "glass": "backdrop-blur-md bg-white/80 border-b border-slate-200/50"
+  },
+  "image_urls": {
+    "login_bg": "https://images.unsplash.com/photo-1630904859543-3e01a3ee4b0e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwc21hbGwlMjBzaG9wJTIwaW50ZXJpb3IlMjBicmlnaHR8ZW58MHx8fHwxNzY3MTE0MDY2fDA&ixlib=rb-4.1.0&q=85",
+    "empty_state": "https://images.unsplash.com/photo-1764779169348-353c6d99dbd0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwc21hbGwlMjBzaG9wJTIwaW50ZXJpb3IlMjBicmlnaHR8ZW58MHx8fHwxNzY3MTE0MDY2fDA&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "Use 'Manrope' for all headings (h1-h3) and 'Inter' for body text.",
+    "Use 'JetBrains Mono' for all currency and numerical data to ensure alignment.",
+    "Implement a 'StatusBadge' component that takes a status (paid, credit, debt) and applies the correct color styles defined in colors.status_colors.",
+    "For the 'New Order' page, use a clean 2-column layout: Left side for product selection, Right side for 'Cart/Summary' and Payment details.",
+    "Ensure the 'Debt' tracking is prominent. Use the warning/danger colors to highlight unpaid amounts.",
+    "Do not use dark mode. Force light mode in tailwind config if necessary.",
+    "Use Lucide-React icons for all UI elements (ShoppingBag, Users, CreditCard, AlertCircle).",
+    "Keep animations subtle: only hover states and simple fade-ins for page transitions."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this.",
+    "Don't make generic centered layouts. Use grids.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for sticky headers.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures or noise overlays can be used sparingly on the login page."
+  ]
+}
