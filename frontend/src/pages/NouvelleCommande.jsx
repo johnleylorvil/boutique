@@ -426,7 +426,7 @@ export default function NouvelleCommande() {
               <CardContent className="space-y-6">
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <Label htmlFor="montant">Montant payé (FCFA)</Label>
+                    <Label htmlFor="montant">Montant payé (HTG)</Label>
                     <Input
                       id="montant"
                       type="number"

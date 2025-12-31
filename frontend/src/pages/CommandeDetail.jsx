@@ -358,7 +358,7 @@ export default function CommandeDetail() {
               <p className="text-2xl font-bold text-red-600 number">{formatCurrency(commande.solde)}</p>
             </div>
             <div>
-              <Label htmlFor="montant">Montant (FCFA) *</Label>
+              <Label htmlFor="montant">Montant (HTG) *</Label>
               <Input
                 id="montant"
                 type="number"

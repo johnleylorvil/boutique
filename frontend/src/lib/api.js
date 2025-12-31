@@ -152,7 +152,7 @@ export const formatCurrency = (amount) => {
     style: 'decimal',
     minimumFractionDigits: 0,
     maximumFractionDigits: 0,
-  }).format(amount) + ' FCFA';
+  }).format(amount) + ' HTG';
 };
 
 /**

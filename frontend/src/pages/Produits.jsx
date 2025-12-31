@@ -284,7 +284,7 @@ export default function Produits() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <Label htmlFor="prix">Prix (FCFA) *</Label>
+                <Label htmlFor="prix">Prix (HTG) *</Label>
                 <Input
                   id="prix"
                   type="number"
